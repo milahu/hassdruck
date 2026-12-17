@@ -4,6 +4,8 @@ Ich drucke nur Hass, kein Platz für Liebe.
 
 Wer Scannen und Drucken kann, der ist klar im Vorteil im Informationskrieg.
 
+Ich drucke zehn Mal billiger als ein Großdrucker.
+
 ![book printer goes brr - milahu](img/book-printer-goes-brr.milahu.2.avif)
 
 
